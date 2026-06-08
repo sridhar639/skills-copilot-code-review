@@ -12,6 +12,14 @@
   --secondary-dark: #c43e00;
   --secondary-text: #ffffff;
 
+  .announcement-banner {
+  background-color: #4caf50;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+}
+
   /* Neutral colors */
   --background: #f5f5f5;
   --surface: #ffffff;
